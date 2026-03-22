@@ -1,0 +1,9 @@
+RewriteEngine On
+RewriteBase /
+
+# If the request is not a file
+RewriteCond %{REQUEST_FILENAME} !-f
+# If the request is not a directory
+RewriteCond %{REQUEST_FILENAME} !-d
+# Redirect everything to index.html
+RewriteRule ^ index.html [L]
